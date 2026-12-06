@@ -61,3 +61,8 @@ Arah UI chat mengikuti [Floating Modal Chat](https://www.assistant-ui.com/exampl
 Grafik GitHub menggunakan kontribusi publik `alwi2022`, di-cache selama 24 jam. Jika layanan kontribusi tidak tersedia, halaman menampilkan tautan GitHub tanpa data buatan.
 
 Konfigurasi Vercel menggunakan framework Next.js dengan redirect domain lama yang tetap dipertahankan. Tidak ada deploy otomatis dari perintah build.
+
+
+Knect project content updated 5 December 2026 in both languages: multi-step approvals, CSV data transfer, THR, Coretax/bank-file export limits, employee documents, lifecycle checklists and targeted rich-text announcements. Public copy distinguishes file generation from tax filing or bank payment acceptance.
+
+Riwayat chat dibaca saat panel pertama dibuka, lalu perubahan disimpan dari aksi pengguna atau respons chat. Membuka halaman portfolio tidak lagi membaca/menulis seluruh riwayat percakapan.

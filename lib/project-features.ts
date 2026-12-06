@@ -16,18 +16,26 @@ export const projectFeatures = {
       ] },
       { title: 'Pengajuan dan persetujuan', items: [
         'Saldo dan pengajuan cuti, lembur, reimbursement, serta koreksi kehadiran dengan riwayat dan status permintaan.',
-        'Alur persetujuan bersama dengan akses sesuai peran, halaman detail untuk admin, dan persetujuan manajer dari aplikasi mobile.',
+        'Kebijakan persetujuan bertingkat per jenis pengajuan, snapshot langkah untuk permintaan yang sudah diajukan, serta persetujuan manajer dari aplikasi mobile.',
       ] },
       { title: 'Payroll dan slip gaji', items: [
-        'Komponen penggajian, kompensasi per karyawan, periode payroll, pemrosesan hasil penggajian, serta laporan.',
+        'Komponen penggajian, kompensasi, BPJS/PPh21, periode payroll, perhitungan THR dengan aturan kontrak, serta laporan.',
         'Slip gaji dapat dibaca karyawan melalui aplikasi. Hasil payroll yang sudah difinalisasi disimpan sebagai snapshot.',
+      ] },
+      { title: 'Dokumen dan siklus karyawan', items: [
+        'Dokumen karyawan privat dengan versi, metadata kedaluwarsa, serta akses yang dibatasi karyawan dan petugas berwenang.',
+        'Checklist onboarding/offboarding dengan penanggung jawab, tenggat, dan penonaktifan akun/sesi sesuai tanggal efektif.',
+      ] },
+      { title: 'Impor/ekspor dan file payroll', items: [
+        'Template CSV, validasi per baris, pemeriksaan duplikat, dan laporan impor sebagian untuk karyawan, shift, komponen gaji, serta saldo cuti.',
+        'Ekspor XML Coretax BPMP/BPA1 dan batch file pembayaran payroll. Ekspor bukan pelaporan pajak atau transfer langsung; penerimaan format bank/DJP tetap perlu diuji.',
       ] },
       { title: 'Kinerja dan rekrutmen', items: [
         'Target kinerja, siklus penilaian, dan review karyawan melalui admin serta akses informasi kinerja pada mobile.',
         'Lowongan, kandidat, dan alur perekrutan dikelola melalui dashboard admin dan API.',
       ] },
       { title: 'Komunikasi dan pelaporan', items: [
-        'Pengumuman beserta halaman detail, inbox notifikasi, laporan operasional, dan catatan audit.',
+        'Pengumuman rich text dengan gambar, lampiran privat, kategori, serta sasaran kantor/departemen; pencarian dan filter pada mobile, inbox notifikasi, laporan, dan catatan audit.',
         'Integrasi Firebase Cloud Messaging untuk push notification; pengiriman bergantung pada konfigurasi Firebase dan APNs untuk iOS.',
       ] },
       { title: 'Akses dan penyimpanan', items: [
@@ -143,18 +151,26 @@ export const projectFeatures = {
       ] },
       { title: 'Requests and approvals', items: [
         'Leave balances and requests, overtime, reimbursements, and attendance corrections with request history and status.',
-        'Shared approval workflows with role-based access, admin detail pages, and manager approvals from mobile.',
+        'Multi-step approval policies by request type, retained step snapshots for submitted requests, and manager approvals from mobile.',
       ] },
       { title: 'Payroll and payslips', items: [
-        'Payroll components, employee compensation, payroll periods, calculation results, and reports.',
+        'Payroll components, employee compensation, BPJS/PPh21, payroll periods, contract-aware THR calculations, and reports.',
         'Employee payslips in the mobile app; finalized payroll results are retained as snapshots.',
+      ] },
+      { title: 'Employee documents and lifecycle', items: [
+        'Private employee documents with versions, expiry metadata, and access limited to employees and authorized staff.',
+        'Onboarding/offboarding checklists with owners, due dates, and effective-date account/session deactivation.',
+      ] },
+      { title: 'Data transfer and payroll files', items: [
+        'CSV templates, row validation, duplicate checks, and partial-import reports for employees, shifts, salary components, and leave balances.',
+        'Coretax BPMP/BPA1 XML exports and payroll bank-file batches. Exports are not tax filing or direct payments; bank/DJP format acceptance still requires testing.',
       ] },
       { title: 'Performance and recruitment', items: [
         'Performance goals, review cycles, and employee reviews in administration, with employee performance access on mobile.',
         'Jobs, candidates, and hiring workflows managed through the admin dashboard and API.',
       ] },
       { title: 'Communication and reporting', items: [
-        'Announcements and detail pages, notification inbox, operational reports, and audit records.',
+        'Rich-text announcements with images, private attachments, categories, office/department audiences, mobile search/filters, notification inbox, reports, and audit records.',
         'Firebase Cloud Messaging integration for push notifications, subject to Firebase configuration and APNs setup for iOS.',
       ] },
       { title: 'Access and storage', items: [

@@ -24,7 +24,7 @@ approximately 150,000 accounts.
 
 ## Projects
 
-- [Knect](https://www.imambahri.com/project/knect): HRIS with a NestJS API, Next.js administration, and Flutter employee app; organization and employee records, shifts, GPS/face attendance, requests/approvals, payroll/payslips, performance, recruitment, announcements, notifications, and reports
+- [Knect](https://www.imambahri.com/project/knect): HRIS with a NestJS API, Next.js administration, and Flutter employee app; organization and employee records, shifts, GPS/face attendance, multi-step approvals, payroll/THR, Coretax/bank-file exports, CSV data transfer, private employee documents, onboarding/offboarding, performance, recruitment, targeted rich-text announcements, notifications, and reports
 - [Taskflow](https://www.imambahri.com/project/taskflow): projects, Kanban, scheduling, workload, collaboration, attachments, notifications, reports, project documents, custom statuses/fields, and OAuth-based MCP connections for AI assistants; an account is required
 - [Satria Gear](https://www.imambahri.com/project/satria-gear): esports tournament platform with an admin operations dashboard, Midtrans payment automation, and an AI agent wired into Discord, GitHub Actions, and Vercel deploy logs
 - [OpenClaw Discord AI Moderator](https://www.imambahri.com/project/openclaw): prototype testing whether AI agents can carry real community moderation workflows

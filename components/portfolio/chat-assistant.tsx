@@ -127,7 +127,8 @@ export function ChatAssistant({ lang }: { lang: LangKey }) {
   const [showHistory, setShowHistory] = useState(false);
   const [showArchived, setShowArchived] = useState(false);
   const [search, setSearch] = useState('');
-  const [storageReady, setStorageReady] = useState(false);
+  const storageReady = useRef(false);
+  const storedThreads = useRef<ChatThread[]>([]);
   const [storageError, setStorageError] = useState(false);
   const [renameId, setRenameId] = useState<string | null>(null);
   const [renameValue, setRenameValue] = useState('');
@@ -164,16 +165,24 @@ export function ChatAssistant({ lang }: { lang: LangKey }) {
     if (element) element.scrollTop = element.scrollHeight;
   }, [messages, loading, error]);
   useEffect(() => () => { controller.current?.abort(); if (copyTimer.current) clearTimeout(copyTimer.current); }, []);
-  useEffect(() => {
-    try { setThreads(parseThreads(localStorage.getItem(THREAD_STORAGE_KEY))); }
+
+  function restoreHistory() {
+    if (storageReady.current) return;
+    try {
+      const saved = parseThreads(localStorage.getItem(THREAD_STORAGE_KEY));
+      storedThreads.current = saved;
+      setThreads(saved);
+    } catch { setStorageError(true); }
+    storageReady.current = true;
+  }
+
+  function updateThreads(update: (previous: ChatThread[]) => ChatThread[]) {
+    const next = update(storedThreads.current);
+    storedThreads.current = next;
+    setThreads(next);
+    try { localStorage.setItem(THREAD_STORAGE_KEY, JSON.stringify(next)); }
     catch { setStorageError(true); }
-    setStorageReady(true);
-  }, []);
-  useEffect(() => {
-    if (!storageReady) return;
-    try { localStorage.setItem(THREAD_STORAGE_KEY, JSON.stringify(threads)); }
-    catch { setStorageError(true); }
-  }, [threads, storageReady]);
+  }
 
   function newChat() {
     setActiveThread(null); setMessages([]); setValue(''); setError(null); setCopied(null); setShowHistory(false); setRenameId(null); setDeleteId(null);
@@ -181,7 +190,7 @@ export function ChatAssistant({ lang }: { lang: LangKey }) {
   }
 
   function remember(threadId: string, nextMessages: Message[], firstQuestion: string) {
-    setThreads(previous => {
+    updateThreads(previous => {
       const existing = previous.find(thread => thread.id === threadId);
       if (!nextMessages.length && !existing) return previous;
       return saveThread(previous, { id: threadId, title: existing?.title ?? firstQuestion.slice(0, 60), archived: existing?.archived ?? false, updatedAt: Date.now(), messages: nextMessages.slice(-100) });
@@ -258,7 +267,7 @@ export function ChatAssistant({ lang }: { lang: LangKey }) {
     <button ref={launcher} type="button" className="portfolio-bot-launcher" data-open={open} data-hint={launcherHint} aria-expanded={open} aria-label={open ? (id ? 'Tutup AI' : 'Close AI') : (id ? 'Ask Imam, tanya AI tentang Imam' : 'Ask Imam, AI portfolio assistant')} aria-haspopup="dialog" aria-controls="alwi-chat" onClick={() => {
       setLauncherHint(false);
       if (dialog.current?.open) dialog.current.close();
-      else { dialog.current?.show(); setOpen(true); input.current?.focus(); }
+      else { restoreHistory(); dialog.current?.show(); setOpen(true); input.current?.focus(); }
     }}>
       {open ? <ChevronDown className="chat-launcher-chevron" aria-hidden="true" /> : <LauncherMascot />}{!open && <span className="chat-launcher-label" aria-hidden="true"><span className="chat-hint-short">AI</span><span className="chat-hint-full">Ask Imam</span></span>}
     </button>
@@ -278,15 +287,15 @@ export function ChatAssistant({ lang }: { lang: LangKey }) {
           <div className="chat-thread-list">
             {!visibleThreads.length && <p className="chat-thread-empty">{search ? (id ? 'Tidak ada hasil.' : 'No matching threads.') : (id ? 'Belum ada percakapan di sini.' : 'No threads here yet.')}</p>}
             {visibleThreads.map(thread => <div key={thread.id} className="chat-thread-row" data-active={thread.id === activeThread}>
-              {renameId === thread.id ? <form className="chat-thread-rename" onSubmit={event => { event.preventDefault(); if (renameValue.trim()) { setThreads(items => items.map(item => item.id === thread.id ? { ...item, title: renameValue.trim().slice(0, 80) } : item)); setRenameId(null); } }}><input autoFocus value={renameValue} maxLength={80} aria-label={id ? 'Nama percakapan' : 'Thread name'} onChange={event => setRenameValue(event.target.value)} onKeyDown={event => { if (event.key === 'Escape') { event.stopPropagation(); setRenameId(null); } }} /><button type="submit" className="chat-icon-button" aria-label={id ? 'Simpan nama' : 'Save name'}><Check /></button><button type="button" onClick={() => setRenameId(null)}>{id ? 'Batal' : 'Cancel'}</button></form> : <>
+              {renameId === thread.id ? <form className="chat-thread-rename" onSubmit={event => { event.preventDefault(); if (renameValue.trim()) { updateThreads(items => items.map(item => item.id === thread.id ? { ...item, title: renameValue.trim().slice(0, 80) } : item)); setRenameId(null); } }}><input autoFocus value={renameValue} maxLength={80} aria-label={id ? 'Nama percakapan' : 'Thread name'} onChange={event => setRenameValue(event.target.value)} onKeyDown={event => { if (event.key === 'Escape') { event.stopPropagation(); setRenameId(null); } }} /><button type="submit" className="chat-icon-button" aria-label={id ? 'Simpan nama' : 'Save name'}><Check /></button><button type="button" onClick={() => setRenameId(null)}>{id ? 'Batal' : 'Cancel'}</button></form> : <>
                 <button type="button" className="chat-thread-open" onClick={() => { setActiveThread(thread.id); setMessages(thread.messages); setValue(''); setError(null); setShowHistory(false); setDeleteId(null); }}>{thread.title}</button>
                 <details className="chat-thread-options"><summary aria-label={id ? `Opsi ${thread.title}` : `Options for ${thread.title}`}><MoreHorizontal /></summary><div className="chat-thread-menu">
                   <button type="button" onClick={() => { setRenameId(thread.id); setRenameValue(thread.title); }}><Pencil />{id ? 'Ganti nama' : 'Rename'}</button>
-                  <button type="button" onClick={() => { setThreads(items => items.map(item => item.id === thread.id ? { ...item, archived: !item.archived } : item)); if (activeThread === thread.id) { setActiveThread(null); setMessages([]); setValue(''); } }}><Archive />{thread.archived ? (id ? 'Pulihkan' : 'Restore') : (id ? 'Arsipkan' : 'Archive')}</button>
+                  <button type="button" onClick={() => { updateThreads(items => items.map(item => item.id === thread.id ? { ...item, archived: !item.archived } : item)); if (activeThread === thread.id) { setActiveThread(null); setMessages([]); setValue(''); } }}><Archive />{thread.archived ? (id ? 'Pulihkan' : 'Restore') : (id ? 'Arsipkan' : 'Archive')}</button>
                   <button type="button" className="chat-thread-delete" onClick={() => setDeleteId(thread.id)}><Trash2 />{id ? 'Hapus' : 'Delete'}</button>
                 </div></details>
               </>}
-              {deleteId === thread.id && <div className="chat-thread-confirm" role="group" aria-label={id ? 'Konfirmasi hapus' : 'Confirm deletion'}><p>{id ? 'Hapus percakapan ini permanen?' : 'Permanently delete this thread?'}</p><button type="button" onClick={() => setDeleteId(null)}>{id ? 'Batal' : 'Cancel'}</button><button type="button" className="chat-thread-delete" onClick={() => { setThreads(items => items.filter(item => item.id !== thread.id)); setDeleteId(null); if (activeThread === thread.id) { setActiveThread(null); setMessages([]); setValue(''); setError(null); } }}>{id ? 'Hapus' : 'Delete'}</button></div>}
+              {deleteId === thread.id && <div className="chat-thread-confirm" role="group" aria-label={id ? 'Konfirmasi hapus' : 'Confirm deletion'}><p>{id ? 'Hapus percakapan ini permanen?' : 'Permanently delete this thread?'}</p><button type="button" onClick={() => setDeleteId(null)}>{id ? 'Batal' : 'Cancel'}</button><button type="button" className="chat-thread-delete" onClick={() => { updateThreads(items => items.filter(item => item.id !== thread.id)); setDeleteId(null); if (activeThread === thread.id) { setActiveThread(null); setMessages([]); setValue(''); setError(null); } }}>{id ? 'Hapus' : 'Delete'}</button></div>}
             </div>)}
           </div>
         </div> : <><div ref={list} className="chat-scroll">

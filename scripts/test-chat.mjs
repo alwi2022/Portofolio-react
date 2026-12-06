@@ -6,11 +6,11 @@ import vm from 'node:vm';
 import ts from 'typescript';
 
 function loadModule(path, requireModule, globals = {}) {
-  const module = { exports: {} };
+  const loadedModule = { exports: {} };
   const output = ts.transpileModule(readFileSync(resolve(path), 'utf8'), { compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022 } }).outputText;
   const names = Object.keys(globals);
-  vm.compileFunction(output, ['require', 'module', 'exports', ...names])(requireModule, module, module.exports, ...Object.values(globals));
-  return module.exports;
+  vm.compileFunction(output, ['require', 'module', 'exports', ...names])(requireModule, loadedModule, loadedModule.exports, ...Object.values(globals));
+  return loadedModule.exports;
 }
 const content = loadModule('lib/content.ts');
 const skills = loadModule('lib/skills.ts');
