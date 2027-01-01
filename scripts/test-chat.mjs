@@ -36,7 +36,7 @@ test('AI profile uses all current portfolio data in both languages', () => {
     assert.equal(data.experience.length, content.langData[lang].experience.items.length);
     assert.equal(data.projects.length, content.langData[lang].projects.items.length);
     assert.equal(data.certificates.length, content.langData[lang].certificates.items.length);
-    assert(data.projects.some(p => p.title === 'Knect'));
+    assert(data.projects.some(p => p.title === 'Satria Gear'));
     assert(data.projects.some(p => p.title === 'Taskflow'));
     assert(data.skills.includes('Flutter'));
     assert(data.education.length > 0);
@@ -44,9 +44,9 @@ test('AI profile uses all current portfolio data in both languages', () => {
 });
 
 test('source links come from real localized portfolio paths', () => {
-  const sources = profile.getChatSources('Brifion, Knect, and Taskflow', 'en');
+  const sources = profile.getChatSources('Brifion, Satria Gear, and Taskflow', 'en');
   assert(sources.some(s => s.href === '/en/experience'));
-  assert(sources.some(s => s.href === '/en/project/knect'));
+  assert(sources.some(s => s.href === '/en/project/satria-gear'));
   assert(sources.some(s => s.href === '/en/project/taskflow'));
   assert.equal(profile.getChatSources('I do not have that information.', 'id').length, 0);
 });
@@ -61,7 +61,7 @@ test('chat route validates requests and supplies current server-owned context', 
       assert.equal(data.context.experience[0].company, 'PT Brifion Marden Group');
       assert(!('system' in data));
       assert(!JSON.stringify(data).includes('Alwi Junior'));
-      return Response.json({ reply: 'Alwi works at Brifion and built Knect.' });
+      return Response.json({ reply: 'Alwi works at Brifion and built Taskflow.' });
     },
   });
   const request = body => new Request('https://portfolio.example/api/chat', { method: 'POST', body: JSON.stringify(body) });

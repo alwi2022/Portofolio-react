@@ -150,12 +150,12 @@ export function ChatAssistant({ lang }: { lang: LangKey }) {
   const thinkingLabels = id ? ['Lagi mikir…', 'Hmm, sebentar…', 'Menyusun jawaban…'] : ['Thinking…', 'Mumbling…', 'Putting it together…'];
   const suggestions = id ? [
     { label: 'Pengalaman terbaru', question: 'Apa peran dan pekerjaan terbaru Imam di Brifion?' },
-    { label: 'Proyek pilihan', question: 'Ceritakan proyek Knect dan Taskflow yang dibangun Imam.' },
+    { label: 'Proyek pilihan', question: 'Ceritakan proyek Satria Gear dan Taskflow yang dibangun Imam.' },
     { label: 'Keahlian teknis', question: 'Apa keahlian utama Imam untuk pengembangan web dan mobile?' },
     { label: 'Hubungi Imam', question: 'Bagaimana cara menghubungi Imam untuk membahas proyek?' },
   ] : [
     { label: 'Recent experience', question: 'What is Imam working on at Brifion?' },
-    { label: 'Selected projects', question: 'Tell me about Knect and Taskflow, built by Imam.' },
+    { label: 'Selected projects', question: 'Tell me about Satria Gear and Taskflow, built by Imam.' },
     { label: 'Technical skills', question: 'What are Imam’s main web and mobile development skills?' },
     { label: 'Contact Imam', question: 'How can I contact Imam to discuss a project?' },
   ];

@@ -11,24 +11,6 @@ export const langData = {
       backHomeLabel: "Back to home",
       items: [
         {
-          slug: "knect",
-          title: "Knect",
-          role: "Full-Stack & Mobile Developer",
-          kicker: "HRIS Web & Mobile",
-          image: "/images/projects/knect/cover.webp",
-          imageCaption: "Employee app screens from the local demo environment.",
-          description: "HRIS for attendance, approvals, payroll/THR, employee documents, and onboarding across a NestJS API, Next.js dashboard, and Flutter app.",
-          body: [
-            "Knect brings employee administration and self-service into one HR system. I built it across three applications: a NestJS REST API with Prisma and PostgreSQL, a Next.js admin dashboard, and a Flutter mobile app for employees.",
-            "The admin side covers organization setup, employee records, shifts, leave and overtime approvals, reimbursements, payroll, performance reviews, recruitment, and reports. Role-based access and organization boundaries are enforced by the API.",
-            "Employees can check their schedule, record attendance with GPS and geofence checks, submit requests, follow approvals, and view announcements and payslips. When required by company policy, attendance also checks a selfie against the employee's profile-photo reference.",
-            "Recent work adds multi-step approval policies, CSV import/export, private employee documents, onboarding/offboarding checklists, THR, and Coretax/bank-file exports. Authentication uses rotating refresh tokens and device sessions. The images show a local demo environment, not production employee records.",
-          ],
-          gallery: [],
-          technologies: ["NestJS", "Next.js", "TypeScript", "PostgreSQL", "Prisma", "Flutter", "Dart"],
-          links: [],
-        },
-        {
           slug: "taskflow",
           title: "Taskflow",
           role: "Full-Stack Developer",
@@ -130,81 +112,6 @@ export const langData = {
             {
               labelKey: "demo",
               url: "https://x.com/p0isonxs/status/1949463249864552547",
-            },
-          ],
-        },
-        {
-          slug: "galaxy-pos",
-          title: "Galaxy POS",
-          role: "Full-Stack Developer",
-          kicker: "Point of Sale, Accounting & Desktop App",
-          image: "/images/projects/galaxy-pos/cover.webp",
-          description: "Multi-branch POS with retail, repair services, inventory, double-entry accounting, cash/bank management, VAT reports, and an offline Windows desktop app.",
-          body: [
-            "Galaxy POS combines checkout, computer repairs, inventory, finance, and accounting for shops with multiple branches. It started from an open-source Laravel POS tutorial project that I extended with operational modules, accounting workflows, interface improvements, and bug fixes.",
-            "Sales, purchases, returns, payments, and repairs connect to stock movements and double-entry journals. The finance modules cover cash and bank accounts, capital, loans, fixed assets, and prepaid items, with financial statements, VAT summaries, and period closing.",
-            "The application is available on the web and as an offline Windows desktop package. The desktop app bundles Laravel, PHP, and SQLite through Electron, including first-run setup and backup/restore, so a store can use its local database without installing a development environment.",
-          ],
-          gallery: [
-            {
-              src: "/images/projects/galaxy-pos/servis-sparepart-added.webp",
-              caption: "Repair spare parts linked to inventory and the service bill (demo data)",
-              width: 1279,
-              height: 609,
-            },
-            {
-              src: "/images/projects/galaxy-pos/nota-kecil.webp",
-              caption: "Small sales receipt rendered from the application's template (demo data)",
-              width: 454,
-              height: 731,
-            },
-            {
-              src: "/images/projects/galaxy-pos/sidebar.webp",
-              caption: "Dashboard with the reworked sidebar and ChartJS reporting",
-              width: 1920,
-              height: 1200,
-            },
-            {
-              src: "/images/projects/galaxy-pos/service.webp",
-              caption: "Service management module",
-              width: 1919,
-              height: 1000,
-            },
-            {
-              src: "/images/projects/galaxy-pos/tracking.webp",
-              caption: "Real-time service status tracking",
-              width: 1920,
-              height: 1200,
-            },
-            {
-              src: "/images/projects/galaxy-pos/whatsapp-notification.webp",
-              caption: "WhatsApp notification sent to the customer with a tracking link",
-              width: 1919,
-              height: 1003,
-            },
-          ],
-          technologies: [
-            "Laravel",
-            "PHP",
-            "Livewire",
-            "Jetstream",
-            "ChartJS",
-            "Electron",
-            "SQLite",
-            "MySQL",
-          ],
-          links: [
-            {
-              labelKey: "demo",
-              url: "https://point-of-sale-a0143e453f08.herokuapp.com/login",
-            },
-            {
-              labelKey: "Docs",
-              url: "https://github.com/alwi2022/galaxy-pos/blob/main/README.md",
-            },
-            {
-              labelKey: "github",
-              url: "https://github.com/alwi2022/galaxy-pos",
             },
           ],
         },
@@ -504,24 +411,6 @@ export const langData = {
       backHomeLabel: "Kembali ke beranda",
       items: [
         {
-          slug: "knect",
-          title: "Knect",
-          role: "Full-Stack & Mobile Developer",
-          kicker: "HRIS Web & Mobile",
-          image: "/images/projects/knect/cover.webp",
-          imageCaption: "Tampilan aplikasi karyawan dari lingkungan demo lokal.",
-          description: "HRIS untuk absensi, persetujuan, payroll/THR, dokumen karyawan, dan onboarding melalui API NestJS, dashboard Next.js, serta aplikasi Flutter.",
-          body: [
-            "Knect menggabungkan administrasi SDM dan layanan mandiri karyawan. Saya membangunnya dalam tiga aplikasi: REST API NestJS dengan Prisma dan PostgreSQL, dashboard admin Next.js, serta aplikasi mobile Flutter untuk karyawan.",
-            "Admin mengelola organisasi, data karyawan, shift, persetujuan cuti dan lembur, reimbursement, payroll, penilaian kinerja, rekrutmen, serta laporan. API membatasi akses berdasarkan peran dan organisasi.",
-            "Karyawan dapat melihat jadwal, mencatat kehadiran dengan pemeriksaan GPS dan geofence, mengajukan permintaan, memantau persetujuan, serta membaca pengumuman dan slip gaji. Jika kebijakan perusahaan mewajibkan, absensi juga memeriksa selfie terhadap referensi foto profil karyawan.",
-            "Pengembangan terbaru mencakup kebijakan persetujuan bertingkat, impor/ekspor CSV, dokumen karyawan privat, checklist onboarding/offboarding, THR, serta ekspor file Coretax/bank. Autentikasi memakai rotasi refresh token dan sesi perangkat. Gambar menampilkan lingkungan demo lokal, bukan data karyawan produksi.",
-          ],
-          gallery: [],
-          technologies: ["NestJS", "Next.js", "TypeScript", "PostgreSQL", "Prisma", "Flutter", "Dart"],
-          links: [],
-        },
-        {
           slug: "taskflow",
           title: "Taskflow",
           role: "Full-Stack Developer",
@@ -623,81 +512,6 @@ export const langData = {
             {
               labelKey: "demo",
               url: "https://x.com/p0isonxs/status/1949463249864552547",
-            },
-          ],
-        },
-        {
-          slug: "galaxy-pos",
-          title: "Galaxy POS",
-          role: "Full-Stack Developer",
-          kicker: "Point of Sale, Akuntansi & Aplikasi Desktop",
-          image: "/images/projects/galaxy-pos/cover.webp",
-          description: "POS multi-cabang dengan kasir, servis, persediaan, jurnal akuntansi, kas/bank, laporan PPN, serta aplikasi desktop Windows offline.",
-          body: [
-            "Galaxy POS menggabungkan kasir, servis komputer, persediaan, keuangan, dan akuntansi untuk toko dengan beberapa cabang. Proyek ini berangkat dari tutorial POS Laravel open-source yang saya kembangkan dengan modul operasional, pembukuan, pembaruan antarmuka, serta perbaikan bug.",
-            "Penjualan, pembelian, retur, pembayaran, dan servis terhubung ke pergerakan stok serta jurnal berpasangan. Modul keuangannya mencakup kas dan bank, modal, pinjaman, aset, serta pembayaran di muka, dilengkapi laporan keuangan, rekap PPN, dan tutup periode.",
-            "Aplikasi tersedia sebagai web dan paket desktop Windows offline. Versi desktop mengemas Laravel, PHP, dan SQLite melalui Electron, termasuk pengaturan awal serta backup/restore, sehingga toko bisa memakai database lokal tanpa memasang lingkungan pengembangan.",
-          ],
-          gallery: [
-            {
-              src: "/images/projects/galaxy-pos/servis-sparepart-added.webp",
-              caption: "Sparepart servis yang terhubung ke stok dan tagihan (data demo)",
-              width: 1279,
-              height: 609,
-            },
-            {
-              src: "/images/projects/galaxy-pos/nota-kecil.webp",
-              caption: "Struk kecil penjualan dari template aplikasi (data demo)",
-              width: 454,
-              height: 731,
-            },
-            {
-              src: "/images/projects/galaxy-pos/sidebar.webp",
-              caption: "Dashboard dengan sidebar baru dan laporan ChartJS",
-              width: 1920,
-              height: 1200,
-            },
-            {
-              src: "/images/projects/galaxy-pos/service.webp",
-              caption: "Modul manajemen servis",
-              width: 1919,
-              height: 1000,
-            },
-            {
-              src: "/images/projects/galaxy-pos/tracking.webp",
-              caption: "Pelacakan status servis secara real-time",
-              width: 1920,
-              height: 1200,
-            },
-            {
-              src: "/images/projects/galaxy-pos/whatsapp-notification.webp",
-              caption: "Notifikasi WhatsApp ke pelanggan berisi tautan tracking",
-              width: 1919,
-              height: 1003,
-            },
-          ],
-          technologies: [
-            "Laravel",
-            "PHP",
-            "Livewire",
-            "Jetstream",
-            "ChartJS",
-            "Electron",
-            "SQLite",
-            "MySQL",
-          ],
-          links: [
-            {
-              labelKey: "demo",
-              url: "https://point-of-sale-a0143e453f08.herokuapp.com/login",
-            },
-            {
-              labelKey: "Docs",
-              url: "https://github.com/alwi2022/galaxy-pos/blob/main/README.md",
-            },
-            {
-              labelKey: "github",
-              url: "https://github.com/alwi2022/galaxy-pos",
             },
           ],
         },
