@@ -38,9 +38,8 @@ export function ProjectDetail({ lang, slug }: { lang: LangKey; slug: string }) {
   const project = t.items.find(item => item.slug === slug);
   if (!project) return null;
   const isTaskflow = project.slug === 'taskflow';
-  const featureKey = project.slug;
-  const featureGroups = featureKey === 'knect' || featureKey === 'galaxy-pos' || featureKey === 'taskflow'
-    ? projectFeatures[lang][featureKey]
+  const featureGroups = project.slug === 'taskflow'
+    ? projectFeatures[lang].taskflow
     : undefined;
   return <article>
     <figure className="mb-8">
