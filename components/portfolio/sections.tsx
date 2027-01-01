@@ -1,6 +1,6 @@
 import Image from 'next/image';
 import Link from 'next/link';
-import { ArrowUpRight, Code, Download, Github, Instagram, Linkedin, Mail, Phone } from 'lucide-react';
+import { ArrowUpRight, Code, Download, Github, Home, Instagram, Linkedin, Mail, Phone } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
 import { langData, type LangKey } from '@/lib/content';
 import { pagePath } from '@/lib/routes';
@@ -17,6 +17,7 @@ export function Intro({ lang }: { lang: LangKey }) {
     </div>
     <div className="flex flex-col gap-1 text-sm [&_svg]:size-4 [&_svg]:shrink-0">
       <p className="flex min-h-6 items-center gap-3 px-3"><Code /><span>{currentExperience.position} <span className="font-medium">@{currentExperience.company}</span></span></p>
+      <a className="profile-link" href="https://www.google.com/maps/search/?api=1&query=Jakarta%2C+Indonesia" target="_blank" rel="noreferrer"><Home />Jakarta, Indonesia</a>
       <a className="profile-link" href="mailto:imambahrialwi21@gmail.com"><Mail />imambahrialwi21@gmail.com</a>
       <a className="profile-link" href="https://www.linkedin.com/in/imambahrialwi/" target="_blank" rel="noreferrer"><Linkedin />linkedin.com/in/imambahrialwi</a>
       <a className="profile-link" href="https://github.com/alwi2022" target="_blank" rel="noreferrer"><Github />github.com/alwi2022</a>

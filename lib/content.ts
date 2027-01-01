@@ -87,7 +87,7 @@ export const langData = {
         {
           slug: "typesynq-royale",
           title: "TypeSynq Royale",
-          period: "Jun ? Jul 2025",
+          period: "Jun – Jul 2025",
           role: "Full-Stack Web3 Developer",
           kicker: "Web3 Typing Game",
           image: "/images/projects/typesynq-royale/cover.webp",
@@ -121,7 +121,6 @@ export const langData = {
         {
           slug: "quickhire-dev",
           title: "QuickHire Dev",
-          period: "2025",
           role: "Full-Stack Developer (Solo Project)",
           kicker: "AI Resume Builder",
           image: "/images/projects/quickhire-dev/cover.png",
@@ -140,7 +139,6 @@ export const langData = {
         {
           slug: "personal-finance-tracker",
           title: "Personal Finance Tracker",
-          period: "2025",
           role: "Full-Stack Developer (Solo Project)",
           kicker: "Personal Finance App",
           image: "/images/projects/personal-finance-tracker/cover.png",
@@ -159,7 +157,7 @@ export const langData = {
         {
           slug: "maneka",
           title: "Maneka",
-          period: "Dec 2024 ? Jan 2025",
+          period: "Dec 2024 – Jan 2025",
           role: "Frontend Developer (Team Project)",
           kicker: "AI Career Planning App",
           image: "/images/projects/maneka/cover.webp",
@@ -511,7 +509,7 @@ export const langData = {
         {
           slug: "typesynq-royale",
           title: "TypeSynq Royale",
-          period: "Jun ? Jul 2025",
+          period: "Jun – Jul 2025",
           role: "Full-Stack Web3 Developer",
           kicker: "Game Ketik Web3",
           image: "/images/projects/typesynq-royale/cover.webp",
@@ -545,7 +543,6 @@ export const langData = {
         {
           slug: "quickhire-dev",
           title: "QuickHire Dev",
-          period: "2025",
           role: "Full-Stack Developer (Proyek Mandiri)",
           kicker: "Pembuat CV dengan AI",
           image: "/images/projects/quickhire-dev/cover.png",
@@ -564,7 +561,6 @@ export const langData = {
         {
           slug: "personal-finance-tracker",
           title: "Personal Finance Tracker",
-          period: "2025",
           role: "Full-Stack Developer (Proyek Mandiri)",
           kicker: "Aplikasi Keuangan Pribadi",
           image: "/images/projects/personal-finance-tracker/cover.png",
@@ -583,7 +579,7 @@ export const langData = {
         {
           slug: "maneka",
           title: "Maneka",
-          period: "Des 2024 ? Jan 2025",
+          period: "Des 2024 – Jan 2025",
           role: "Frontend Developer (Team Project)",
           kicker: "Aplikasi Karier Berbasis AI",
           image: "/images/projects/maneka/cover.webp",
