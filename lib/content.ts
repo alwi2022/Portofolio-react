@@ -2,7 +2,7 @@ export const langData = {
   en: {
     hero: {
       typed: ["Full-Stack Developer", "Backend Developer"],
-      desc: "I build web products with TypeScript, Next.js, and Node.js, with a focus on backend APIs, PostgreSQL, and transaction integrity. At GemilangWorks, I built Knect HRIS and Galaxy POS. For Konten.com, I built the Kelas Clipper backend and delivered 76 API endpoints, 22 PostgreSQL tables, and 23 migrations.",
+      desc: "Full-Stack Developer with 2 years of experience in building and maintaining production web applications with TypeScript, React, Next.js, Node.js, and PostgreSQL. Delivers features across frontend applications, REST APIs, and relational databases, including authentication, payments, third-party integrations, and database migrations. Built the backend for an education platform integrated with approximately 150,000 existing accounts and developed inventory and financial transaction workflows for a retail and distribution MVP.",
     },
     projects: {
       sectionTitle: "Projects",
@@ -423,7 +423,7 @@ export const langData = {
         "Pengembang Perangkat Lunak",
         "Penggemar Teknologi",
       ],
-      desc: "Saya membangun produk web dengan TypeScript, Next.js, dan Node.js, dengan fokus pada API backend, PostgreSQL, dan integritas transaksi. Di GemilangWorks, saya membangun Knect HRIS dan Galaxy POS. Untuk Konten.com, saya membangun backend Kelas Clipper dengan 76 endpoint API, 22 tabel PostgreSQL, dan 23 migrasi.",
+      desc: "Full-Stack Developer dengan 2 tahun pengalaman membangun dan memelihara aplikasi web produksi menggunakan TypeScript, React, Next.js, Node.js, dan PostgreSQL. Mengembangkan fitur lintas aplikasi frontend, REST API, dan basis data relasional, termasuk autentikasi, pembayaran, integrasi pihak ketiga, serta migrasi database. Membangun backend untuk platform edukasi yang terintegrasi dengan sekitar 150.000 akun eksisting dan mengembangkan alur transaksi persediaan serta keuangan untuk MVP ritel dan distribusi.",
     },
 
     projects: {
