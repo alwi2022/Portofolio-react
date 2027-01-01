@@ -23,12 +23,12 @@ on a shared production database serving approximately 150,000 accounts.
 
 ## Projects
 
-- [Knect](https://www.imambahri.com/project/knect): HRIS with a NestJS API, Next.js administration, and Flutter employee app; organization and employee records, shifts, GPS/face attendance, multi-step approvals, payroll/THR, Coretax/bank-file exports, CSV data transfer, private employee documents, onboarding/offboarding, performance, recruitment, targeted rich-text announcements, notifications, and reports
 - [Taskflow](https://www.imambahri.com/project/taskflow): projects, Kanban, scheduling, workload, collaboration, attachments, notifications, reports, project documents, custom statuses/fields, and OAuth-based MCP connections for AI assistants; an account is required
-- [Satria Gear](https://www.imambahri.com/project/satria-gear): esports tournament platform with an admin operations dashboard, Midtrans payment automation, and an AI agent wired into Discord, GitHub Actions, and Vercel deploy logs
+- [Satria Gear](https://www.imambahri.com/project/satria-gear): esports tournament platform (May – Jun 2026) with an admin operations dashboard, Midtrans payment automation, and an AI agent wired into Discord, GitHub Actions, and Vercel deploy logs
 - [OpenClaw Discord AI Moderator](https://www.imambahri.com/project/openclaw): prototype testing whether AI agents can carry real community moderation workflows
 - [TypeSynq Royale](https://www.imambahri.com/project/typesynq-royale): real-time multiplayer typing battle with on-chain betting on the Monad Testnet; top 6 at the official Monad Game Hackathon
-- [Galaxy POS](https://www.imambahri.com/project/galaxy-pos): Laravel multi-branch POS with retail, repairs, stock/returns, cash/bank/capital, loans/assets, double-entry journals, ledgers, financial statements, VAT summaries, period closing, and an offline Electron/PHP/SQLite Windows desktop app with backup/restore
+- [QuickHire Dev](https://www.imambahri.com/project/quickhire-dev): AI-assisted resume builder with step-by-step forms, AI-generated summaries and experience drafts, clean layouts, and PDF export
+- [Personal Finance Tracker](https://www.imambahri.com/project/personal-finance-tracker): full-stack personal finance app for income/expense tracking, real-time monthly charts, Email OTP login, and Excel export
 - [Maneka](https://www.imambahri.com/project/maneka): AI-powered career planning app built on Howard Gardner's Theory of Multiple Intelligences
 
 ## Experience
