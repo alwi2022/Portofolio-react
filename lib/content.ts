@@ -404,6 +404,12 @@ export const langData = {
           image: "/images/certificates/hackerrank-nodejs.webp",
           credentialUrl: "https://www.hackerrank.com/certificates/d9e76b8ad085",
         },
+        {
+          title: "React (Basic) - HackerRank",
+          issuer: "HackerRank",
+          image: "/images/certificates/hackerrank-react.webp",
+          credentialUrl: "https://www.hackerrank.com/certificates/bb7a82f2383c",
+        },
       ],
     },
 
@@ -826,6 +832,12 @@ export const langData = {
           issuer: "HackerRank",
           image: "/images/certificates/hackerrank-nodejs.webp",
           credentialUrl: "https://www.hackerrank.com/certificates/d9e76b8ad085",
+        },
+        {
+          title: "React (Basic) - HackerRank",
+          issuer: "HackerRank",
+          image: "/images/certificates/hackerrank-react.webp",
+          credentialUrl: "https://www.hackerrank.com/certificates/bb7a82f2383c",
         },
       ],
     },
