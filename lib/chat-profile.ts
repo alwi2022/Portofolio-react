@@ -6,7 +6,7 @@ export function getChatProfile(lang: LangKey) {
   const content = langData[lang];
   return {
     name: 'Imam Bahri Alwi',
-    location: 'Jakarta, Indonesia',
+    location: 'Indonesia',
     summary: content.hero.desc,
     skills,
     links: {

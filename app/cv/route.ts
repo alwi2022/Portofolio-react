@@ -14,7 +14,7 @@ export async function GET() {
     headers: {
       'Content-Type': 'application/pdf',
       // `inline` opens the PDF in the browser tab; use `attachment` to force a download.
-      'Content-Disposition': `inline; filename="${CV_FILE}"`,
+      'Content-Disposition': `inline; filename="Imam_Bahri_Alwi_Full_Stack_Developer.pdf"`,
       'Cache-Control': 'public, max-age=86400',
     },
   });

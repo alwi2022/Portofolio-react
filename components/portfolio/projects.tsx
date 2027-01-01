@@ -38,18 +38,19 @@ export function ProjectDetail({ lang, slug }: { lang: LangKey; slug: string }) {
   const project = t.items.find(item => item.slug === slug);
   if (!project) return null;
   const isTaskflow = project.slug === 'taskflow';
-  const featureGroups = project.slug === 'taskflow'
+  const featureGroups = isTaskflow
     ? projectFeatures[lang].taskflow
     : undefined;
   return <article>
-    <figure className="mb-8">
+    {project.image && <figure className="mb-8">
       {isTaskflow ? <a href={project.image} target="_blank" rel="noreferrer" className="block rounded-md" aria-label={lang === 'id' ? 'Lihat jadwal mingguan ukuran penuh' : 'View full-size weekly planner'}>
         <Image src={project.image} alt={project.imageCaption} width={1920} height={1200} preload fetchPriority="high" className="h-auto w-full rounded-md border" sizes="(max-width: 768px) calc(100vw - 64px), 576px" />
       </a> : <Image src={project.image} alt={'imageCaption' in project ? project.imageCaption : `${project.title} preview`} width={960} height={540} preload fetchPriority="high" className="aspect-video w-full rounded-md border object-cover" sizes="(max-width: 768px) calc(100vw - 64px), 576px" />}
       {'imageCaption' in project && <figcaption className="mt-2 text-xs text-muted-foreground">
         {project.imageCaption}
       </figcaption>}
-    </figure>
+    </figure>}
+    {'period' in project && <p className="mb-4 text-sm text-muted-foreground">{project.period}</p>}
     <div className="flex flex-col gap-4 leading-relaxed">{project.body.map(paragraph => <p key={paragraph}>{paragraph}</p>)}</div>
     {featureGroups && <section className="mt-10" aria-labelledby="project-features-title">
       <h2 id="project-features-title" className="text-lg font-medium">{lang === 'id' ? 'Fitur' : 'Features'}</h2>

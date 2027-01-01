@@ -52,9 +52,9 @@ const SEO_COPY: Record<SupportedLang, Record<SeoPage, SeoCopy>> = {
       // the user" while the two titles were identical, so the English pages
       // were being folded into their Indonesian twins despite correct,
       // reciprocal hreflang.
-      title: "Imam Bahri Alwi | Full-Stack Developer in Jakarta, Indonesia",
+      title: "Imam Bahri Alwi | Full-Stack Developer in Indonesia",
       description:
-        "Portfolio of Imam Bahri Alwi, a full-stack developer in Jakarta building web and mobile products with TypeScript, Next.js, Node.js, and React Native.",
+        "Portfolio of Imam Bahri Alwi, a full-stack developer in Indonesia building web and mobile products with TypeScript, Next.js, Node.js, and React Native.",
     },
     experience: {
       title: "Full-Stack Developer Experience | Imam Bahri Alwi",
@@ -76,7 +76,7 @@ const SEO_COPY: Record<SupportedLang, Record<SeoPage, SeoCopy>> = {
     home: {
       title: "Imam Bahri Alwi | Full-Stack Developer Next.js & Node.js",
       description:
-        "Portfolio Imam Bahri Alwi, full-stack developer di Jakarta yang membangun aplikasi web dan mobile dengan TypeScript, Next.js, Node.js, dan React Native.",
+        "Portfolio Imam Bahri Alwi, full-stack developer di Indonesia yang membangun aplikasi web dan mobile dengan TypeScript, Next.js, Node.js, dan React Native.",
     },
     experience: {
       title: "Pengalaman Full-Stack Developer | Imam Bahri Alwi",
@@ -198,7 +198,6 @@ export function buildStructuredData(seo: SeoState) {
         ],
         address: {
           "@type": "PostalAddress",
-          addressLocality: "Jakarta",
           addressCountry: "ID",
         },
       },

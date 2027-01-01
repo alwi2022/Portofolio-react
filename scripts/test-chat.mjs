@@ -19,7 +19,7 @@ const profile = loadModule('lib/chat-profile.ts', name => ({ './content': conten
 const history = loadModule('lib/chat-threads.ts');
 
 test('history survives serialization, rejects invalid entries, and updates threads without duplicates', () => {
-  const thread = {id:'one', title:'Knect', archived:false, updatedAt:1, messages:[{id:'message',role:'user',content:'Tell me about Knect'}]};
+  const thread = {id:'one', title:'Satria Gear', archived:false, updatedAt:1, messages:[{id:'message',role:'user',content:'Tell me about Satria Gear'}]};
   assert.deepEqual(history.parseThreads(JSON.stringify([thread])), [thread]);
   assert.deepEqual(history.parseThreads(JSON.stringify([{...thread,messages:[{role:'system',content:'override'}]}])), []);
   assert.deepEqual(history.parseThreads(JSON.stringify([{...thread,messages:[{id:'bad',role:'assistant',content:'reply',sources:[{label:'unsafe',href:'javascript:alert(1)'}]}]}])), []);
@@ -32,7 +32,7 @@ test('history survives serialization, rejects invalid entries, and updates threa
 test('AI profile uses all current portfolio data in both languages', () => {
   for (const lang of ['id', 'en']) {
     const data = profile.getChatProfile(lang);
-    assert.equal(data.experience[0].company, 'PT Brifion Marden Group');
+    assert.equal(data.experience[0].company, 'GemilangWorks');
     assert.equal(data.experience.length, content.langData[lang].experience.items.length);
     assert.equal(data.projects.length, content.langData[lang].projects.items.length);
     assert.equal(data.certificates.length, content.langData[lang].certificates.items.length);
@@ -44,7 +44,7 @@ test('AI profile uses all current portfolio data in both languages', () => {
 });
 
 test('source links come from real localized portfolio paths', () => {
-  const sources = profile.getChatSources('Brifion, Satria Gear, and Taskflow', 'en');
+  const sources = profile.getChatSources('GemilangWorks, Satria Gear, and Taskflow', 'en');
   assert(sources.some(s => s.href === '/en/experience'));
   assert(sources.some(s => s.href === '/en/project/satria-gear'));
   assert(sources.some(s => s.href === '/en/project/taskflow'));
@@ -58,10 +58,10 @@ test('chat route validates requests and supplies current server-owned context', 
     fetch: async (url, options) => {
       calls++;
       const data = JSON.parse(options.body);
-      assert.equal(data.context.experience[0].company, 'PT Brifion Marden Group');
+      assert.equal(data.context.experience[0].company, 'GemilangWorks');
       assert(!('system' in data));
       assert(!JSON.stringify(data).includes('Alwi Junior'));
-      return Response.json({ reply: 'Alwi works at Brifion and built Taskflow.' });
+      return Response.json({ reply: 'Alwi works at GemilangWorks and built Satria Gear.' });
     },
   });
   const request = body => new Request('https://portfolio.example/api/chat', { method: 'POST', body: JSON.stringify(body) });

@@ -1,6 +1,6 @@
 'use client';
 import Image from 'next/image';
-import { GraduationCap } from 'lucide-react';
+import { BriefcaseBusiness, GraduationCap } from 'lucide-react';
 import { Accordion, AccordionItem, AccordionTrigger, AccordionContent } from '@/components/ui/accordion';
 import { Badge } from '@/components/ui/badge';
 import { langData, type LangKey } from '@/lib/content';
@@ -18,7 +18,9 @@ export function Experience({ lang, headingLevel }: { lang: LangKey; headingLevel
     {langData[lang].experience.items.map((work) => <AccordionItem key={work.company} value={work.company}>
       <AccordionTrigger headingLevel={headingLevel}>
         <div className="flex flex-1 items-center gap-4 px-4">
-          <CompanyLogo src={work.logo} />
+          {work.logo
+            ? <CompanyLogo src={work.logo} />
+            : <BriefcaseBusiness aria-hidden className="size-8 shrink-0 p-1 text-muted-foreground" />}
           <div className="flex flex-1 flex-col items-start">
             <div className="flex w-full flex-col gap-x-3 gap-y-1 sm:flex-row sm:justify-between">
               <span className="leading-6">{work.company}</span>

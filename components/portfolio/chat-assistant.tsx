@@ -149,12 +149,12 @@ export function ChatAssistant({ lang }: { lang: LangKey }) {
   const visibleThreads = threads.filter(thread => thread.archived === showArchived && `${thread.title} ${thread.messages.map(message => message.content).join(' ')}`.toLocaleLowerCase().includes(search.toLocaleLowerCase()));
   const thinkingLabels = id ? ['Lagi mikir…', 'Hmm, sebentar…', 'Menyusun jawaban…'] : ['Thinking…', 'Mumbling…', 'Putting it together…'];
   const suggestions = id ? [
-    { label: 'Pengalaman terbaru', question: 'Apa peran dan pekerjaan terbaru Imam di Brifion?' },
+    { label: 'Pengalaman terbaru', question: 'Apa peran dan pekerjaan terbaru Imam di GemilangWorks?' },
     { label: 'Proyek pilihan', question: 'Ceritakan proyek Satria Gear dan Taskflow yang dibangun Imam.' },
     { label: 'Keahlian teknis', question: 'Apa keahlian utama Imam untuk pengembangan web dan mobile?' },
     { label: 'Hubungi Imam', question: 'Bagaimana cara menghubungi Imam untuk membahas proyek?' },
   ] : [
-    { label: 'Recent experience', question: 'What is Imam working on at Brifion?' },
+    { label: 'Recent experience', question: 'What is Imam working on at GemilangWorks?' },
     { label: 'Selected projects', question: 'Tell me about Satria Gear and Taskflow, built by Imam.' },
     { label: 'Technical skills', question: 'What are Imam’s main web and mobile development skills?' },
     { label: 'Contact Imam', question: 'How can I contact Imam to discuss a project?' },

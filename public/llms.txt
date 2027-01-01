@@ -1,25 +1,24 @@
 # Imam Bahri Alwi
 
-> Imam Bahri Alwi is a full-stack developer in Jakarta, Indonesia, building production web and mobile systems across frontend, backend, databases, authentication, payments, automation, and SEO. Primary stack: TypeScript, Next.js, React Native, Node.js, NestJS, Express, Prisma, PostgreSQL, and Supabase.
+> Imam Bahri Alwi is a full-stack developer in Indonesia, building production web and mobile systems across frontend, backend, databases, authentication, payments, automation, and SEO. Primary stack: TypeScript, Next.js, React Native, Node.js, NestJS, Express, Prisma, PostgreSQL, and Supabase.
 
 The site is a personal portfolio. Indonesian is the default language and is served
 at the bare path; English lives under /en. Both languages carry the same content.
 
 ## Current role
 
-Software Engineer (Contract) at PT Brifion Marden Group (October 2026 - present).
-Work covers a supermarket/distribution system, backend and database design,
-authentication and access control, stock and journal foundations, transaction
-integrity, integration testing, solution demos, and AI-assisted outreach planning.
+Software Engineer (Full Stack) at GemilangWorks since October 2026. Built Knect HRIS,
+Galaxy POS, the GemilangWorks company website, internal OpenBot workflows, and
+a custom ERP MVP backend for a client.
 Previously Full-Stack Developer at Konten.com (June - October 2026). Also built
-the Kelas Clipper backend: 76 endpoints on a shared production database serving
-approximately 150,000 accounts.
+the Kelas Clipper backend: 76 API endpoints, 22 PostgreSQL tables, and 23 migrations
+on a shared production database serving approximately 150,000 accounts.
 
 ## Pages
 
 - [Home](https://www.imambahri.com/): profile, skills, GitHub contributions, professional experience, education, and certificates
-- [Professional experience](https://www.imambahri.com/experience): six roles, each with responsibilities and the stack used
-- [Projects](https://www.imambahri.com/project): index of seven selected projects
+- [Professional experience](https://www.imambahri.com/experience): roles with responsibilities and the stack used
+- [Projects](https://www.imambahri.com/project): index of selected projects
 - [Certificates](https://www.imambahri.com/certificates): seven credentials with verification links
 
 ## Projects
@@ -34,9 +33,8 @@ approximately 150,000 accounts.
 
 ## Experience
 
-- PT Brifion Marden Group, Software Engineer (Contract) (October 2026 - present)
+- GemilangWorks, Software Engineer (Full Stack) (October 2026 – present)
 - Konten.com, Full-Stack Developer (June - October 2026)
-- Kelas Clipper, Backend Developer (August 2026 – September 2026)
 - PT. Berkat Indah Garment (DRX), Full-Stack Developer (May 2025 – June 2026)
 - Hallo Hukum, Frontend Developer (February – May 2025, contract, completed)
 - ExplorePulau.id, Web Developer & SEO Recovery, freelance (March – April 2025)
@@ -51,7 +49,7 @@ approximately 150,000 accounts.
 - Email: imambahrialwi21@gmail.com
 - GitHub: https://github.com/alwi2022
 - LinkedIn: https://www.linkedin.com/in/imambahrialwi
-- CV (PDF): https://www.imambahri.com/fullstack-cv-imambahrialwi.pdf
+- CV (PDF): https://www.imambahri.com/cv
 
 ## Optional
 
